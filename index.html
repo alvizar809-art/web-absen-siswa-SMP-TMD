@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelas & Absensi</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; }
+        .container { max-width: 500px; margin: 30px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #007bff; text-align: center; margin-bottom: 5px; }
+        .materi { background: #e7f3ff; padding: 15px; border-left: 5px solid #007bff; border-radius: 6px; margin: 20px 0; }
+        label { font-weight: bold; display: block; margin-top: 15px; color: #333; }
+        input[type="text"], select { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+        button { background-color: #28a745; color: white; padding: 12px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-size: 16px; font-weight: bold; margin-top: 20px; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Selamat Datang Siswa/I SMP TAMAN MANGGAH DUA!</h1>
+    <p style="text-align: center; color: #666;">Silakan baca materi dan isi absensi hari ini.</p>
+
+    <div class="materi">
+        <h3>📚 Materi Hari Ini: Website Dinamis</h3>
+        <p>Website dinamis adalah website yang isinya bisa berubah sesuai interaksi pengguna, contohnya seperti sistem absensi di bawah ini.</p>
+    </div>
+
+    <form action="/absen" method="POST">
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" placeholder="Ketik nama kamu..." required>
+
+        <label for="kelas">Pilih Kelas:</label>
+        <select id="kelas" name="kelas" required>
+            <option value="">-- Pilih --</option>
+            <option value="X-RPL-1">KELAS VII</option>
+            <option value="X-RPL-2">KELAS VIII</option>
+            <option value="X-RPL-3">KELAS IX</option>
+        </select>
+
+        <button type="submit">Kirim Absen Sekarang</button>
+    </form>
+</div>
+
+</body>
+</html>
